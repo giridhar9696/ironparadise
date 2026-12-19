@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --color-background: #151614;
+  --color-foreground: #f5f4ed;
+  --color-card: #20211c;
+  --color-card-foreground: #f5f4ed;
+  --color-muted: #292c22;
+  --color-muted-foreground: #a3a897;
+  --color-primary: #e7f341;
+  --color-primary-foreground: #151614;
+  --color-border: #34352e;
+  --color-ring: #e7f341;
+  --radius-lg: 0.75rem;
+}
+
+@keyframes scroll-up-smooth {
+  from { transform: translateY(0); }
+  to { transform: translateY(-50%); }
+}
+@keyframes scroll-down-smooth {
+  from { transform: translateY(-50%); }
+  to { transform: translateY(0); }
+}
